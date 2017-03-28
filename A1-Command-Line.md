@@ -17,7 +17,7 @@ You will submit your assignments using a [Cloud9](https://c9.io/) workspace.  Yo
    * Access: Public
 * Open the new workspace you created
 * Click _Share_ in the top right corner.
-* Under the _Invite People_ box, invite your TA with _RW_ access.  Their Cloud9 id can be found in the course syllabus.
+* Under the _Invite People_ box, invite your TA with _RW_ access.  The TA's Cloud9 id can be found in the course syllabus.
 
 ## Learn the Command Line Interface (20 points)
 
