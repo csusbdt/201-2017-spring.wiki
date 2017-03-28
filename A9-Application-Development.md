@@ -47,4 +47,4 @@ You will not be able to do this problem using the Cloud9 workspace because the w
 
 ## Submit Your Work
 
-Submit your work by sending the url of your Cloud9 workspace to the teaching assistant and CC me.  The subject line of your email should be _201 Assignment: Application_.
+Submit your work by sending the url of your Cloud9 workspace to the teaching assistant and CC me.  The subject line of your email should be _CSE201 Assignment: Application_.
