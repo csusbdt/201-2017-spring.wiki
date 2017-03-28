@@ -9,7 +9,7 @@ Lab Sec 03:       Tue 4:00 - 5:45, JB 359
 Textbook:         No textbook; free Web-based content only.
 Website:          https://github.com/csusbdt/201-2017-spring/wiki
 Instructor:       Dr. David Turner
-Assistant:        Eric Tomasso
+Assistant:        Eric Tomasso (Cloud9 id: eric_tomasso)
 Email:            "David Turner" <dturner@csusb.edu>
                   "Eric Tomasso" <eric.tomasso@gmail.com>
 Office hours:     David Turner: Mondays 1:00 - 4:00, Thursdays 3:00 - 4:00
