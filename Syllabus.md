@@ -4,7 +4,7 @@ School:           CSUSB
 Quarter:          Spring 2017
 Prerequisites:    Some exposure to programming
 Lecture:          Online
-Lab Sec 02:       01:30 PM - 03:20, JB 360
+Lab Sec 02:       Mon 01:30 PM - 03:20, JB 360
 Lab Sec 03:       Tue 4:00 - 5:45, JB 359
 Textbook:         No textbook; free Web-based content only.
 Website:          https://github.com/csusbdt/201-2017-spring/wiki
