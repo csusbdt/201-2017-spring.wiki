@@ -7,7 +7,7 @@ Lecture:          Online
 Lab Sec 02:       01:30 PM - 03:20, JB 360
 Lab Sec 03:       Tue 5:30 - 7:20, JB 358
 Textbook:         No textbook; free Web-based content only.
-Website:          https://github.com/csusbdt/201/wiki/
+Website:          https://github.com/csusbdt/201-2017-spring/wiki
 Instructor:       Dr. David Turner
 Assistant:        Eric Tomasso
 Email:            "David Turner" <dturner@csusb.edu>
