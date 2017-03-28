@@ -67,7 +67,7 @@ Note: You solved a similar problem in the [[A4 Loops]] assignment.
 
 ## Submit Your Work
 
-Submit your work by sending the url of your Cloud9 workspace to the teaching assistant.  The subject line of your email should be _201 Assignment: Vectors_.
+Submit your work by sending the url of your Cloud9 workspace to the teaching assistant.  The subject line of your email should be _CSE201 Assignment: Vectors_.
 
 ## Example quiz questions
 
