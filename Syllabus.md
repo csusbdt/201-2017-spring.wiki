@@ -17,7 +17,7 @@ Office hours:     David Turner: Mondays 1:00 - 4:00, Thursdays 3:00 - 4:00
 
 ## Course Format
 
-The course is centered around 9 programming problem assignments.  There is an assignment for each lab meeting except the last lab, which is used for taking the final exam.  During the labs, you will focus on preparing for a quiz that will be given in the next lab session.  You will also be able to work on the programming problem assignments. The last lab will be used for a comprehensive final exam, which will look like a long quiz covering all course topics.
+The course is centered around 9 programming problem assignments.  There is an assignment for each lab meeting except the last lab.  Each of the lab sessions starts with a quiz of the material covered in the previous week.  After the quiz, you can use the lab time to prepare for next week's quiz or you can work on the programming problem assignments. The last lab will be used for a comprehensive final exam, which will look like a long quiz covering all course topics.
 
 Attendance in the weekly lab sessions is required.  Before attending the lab session, you should study the corresponding lecture and reading material, which is available on the course website.
 
