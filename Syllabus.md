@@ -38,7 +38,7 @@ Attendance in the weekly lab sessions is required.  Before attending the lab ses
 
 ## Assignments/Labs
 
-__DEADLINE:__ Lab assignments are due 4 days after your lab session.
+__DEADLINE:__ Lab assignments are due prior to the next lab session.
 
 In this course, you will complete a sequence of assignments, which I also refer to as labs. These assignments involve research, programming and problem solving. You will produce source code for each assignment. Source code is text that are in files. For each assignment, you will create a folder inside a Cloud9 workspace and place the source code files for the assignment in the assignment folder. The assignments can be completed using a Web browser with an Internet connection. If you don't own a computer or have an Internet connection, then you can work on lab computers in JB 359, JB 358 and JB 360.
 
