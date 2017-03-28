@@ -68,7 +68,7 @@ In the main function of your program, provide test code for the _isPrime_ and _i
 
 ## Submit your work
 
-Submit your work by sending the url of your Cloud9 workspace to the teaching assistant and CC me.  The subject line of your email should be _201 Assignment: Classes_.
+Submit your work by sending the url of your Cloud9 workspace to the teaching assistant and CC me.  The subject line of your email should be _CSE201 Assignment: Classes_.
 
 ## Example quiz questions
 
