@@ -1,11 +1,11 @@
 ~~~
 Course:           CSE 201 Introduction to Computer Science I
 School:           CSUSB
-Quarter:          Fall 2016
+Quarter:          Spring 2017
 Prerequisites:    Some exposure to programming
 Lecture:          Online
-Lab Sec 02:       Mon 1:30 - 3:20, JB 359
-Lab Sec 08:       Tue 5:30 - 7:20, JB 358
+Lab Sec 02:       01:30 PM - 03:20, JB 360
+Lab Sec 03:       Tue 5:30 - 7:20, JB 358
 Textbook:         No textbook; free Web-based content only.
 Website:          https://github.com/csusbdt/201/wiki/
 Instructor:       Dr. David Turner
