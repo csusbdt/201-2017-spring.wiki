@@ -2,9 +2,9 @@
 
 A variable names of a portion of memory that represents a value.
 
-Variable names start with a letter or an underscore.  After the first character, variable names may also include digits.  Reserved words that can not be used for variable names.  These include _for_, _if_, _while_ and other names that are part of the C++ language.  See [Variables and Types](http://www.cplusplus.com/doc/tutorial/variables/) for a list of reserved words.
+Variable names start with a letter or an underscore.  After the first character, variable names may also include digits.  Reserved words can not be used for variable names:  these include _for_, _if_, _while_ and other names that are part of the C++ language.  See [Variables and Types](http://www.cplusplus.com/doc/tutorial/variables/) for a list of reserved words.
 
-All programmer chosen identifiers, which includes variable names, are case sensitive.  This means `Alice` and `alice` are different names.
+All programmer-chosen identifiers, which includes variable names, are case sensitive.  This means `Alice` and `alice` are different names.
 
 ## Types
 
