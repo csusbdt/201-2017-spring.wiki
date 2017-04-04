@@ -80,6 +80,14 @@ The above command generates an executable file named _a.out_. To run this file, 
 ./a.out
 ~~~
 
+If you want your executable to have a name and not just a.out, you would instead type the code below.
+For the purposes of this course, please name the executable the same name as the filename, but without the .cpp
+
+~~~
+c++ filename.cpp -o filename
+~~~
+
+
 Modify the source code in _hello.cpp_ so that it displays _Hello, Alice._ Test that your changes produce an executable file that runs as expected.
 
 ## Submit Your Work
