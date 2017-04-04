@@ -1,6 +1,9 @@
 ## Assignment Folder
 
-The source code files for this assignment should be placed in a folder named _conditions_ in your Cloud9 workspace.  The files should be named as _ex1.cpp_ for exercise 1, _ex2.cpp_ for exercise 2, and so on.
+The source code files for this assignment should be placed in a folder named _conditions_ in your Cloud9 workspace.  The files should be named as _ex1.cpp_ for exercise 1, _ex2.cpp_ for exercise 2, and so on. When compiling your files, remember to use the command below so the executables will have their own names instead of just _a.out_
+~~~
+c++ filename.cpp -o filename
+~~~
 
 ## Exercise 1: Practice with mathematical expressions (10 points)
 
