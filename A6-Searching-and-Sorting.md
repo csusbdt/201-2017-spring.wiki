@@ -58,6 +58,7 @@ Run fast.cpp and notice how quickly it terminates. The reason for this is that t
 
 Submit your work by sending the url of your Cloud9 workspace to the teaching assistant and CC me.  The subject line of your email should be _CSE201 Assignment: Searching and Sorting_.
 
+<!--
 ## Example quiz questions
 
 1) Implement a function that searches for a given value _k_ in an array of integers. Do not assume the values are in order. If the value is found, the function returns the index of the value in the array; otherwise it returns -1. The following is a declaration of the function.
@@ -80,7 +81,7 @@ int binarySearch(int a[], int size, int k)
 void mysort(int a[], int len)
 ~~~
 
-<!--
+
 ## Answers to example quiz questions
 
 1) 
