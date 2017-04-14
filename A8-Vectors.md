@@ -69,6 +69,8 @@ Note: You solved a similar problem in the [[A4 Loops]] assignment.
 
 Submit your work by sending the url of your Cloud9 workspace to the teaching assistant.  The subject line of your email should be _CSE201 Assignment: Vectors_.
 
+
+<!--
 ## Example quiz questions
 
 1) Any of the above problems may appear on a quiz.
@@ -147,7 +149,6 @@ int maxValue(vector<int> & v) {
 }
 ~~~
 
-<!--
 ## Answers to example quiz questions
 
 4) 
