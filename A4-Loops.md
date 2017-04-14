@@ -67,6 +67,7 @@ Include a description of your test cases in a multi-line comment near the top of
 
 Submit your work by sending the url of your Cloud9 workspace to the teaching assistant and CC the instructor.  The subject line of your email should be _CSE201 Assignment: Loops_.
 
+<!--
 ## Example quiz questions
 
 1) Any problem from the above exercises.
@@ -127,7 +128,7 @@ cout << i;
 
 9) Implement the guess-the-number game.
 
-<!--
+
 ## Answers to example quiz questions
 
 2) 4 10
