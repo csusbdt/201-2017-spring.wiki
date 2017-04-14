@@ -64,6 +64,7 @@ Write a program that prompts the user for a lower bound and an upper bound.  Aft
 
 Submit your work by sending the url of your Cloud9 workspace to the teaching assistant and CC the instructor.  The subject line of your email should be _CSE201 Assignment: Functions_.
 
+<!--
 ## Example quiz questions
 
 1) Any of the above or similar problems.
@@ -73,7 +74,7 @@ Submit your work by sending the url of your Cloud9 workspace to the teaching ass
 bool isLucky(int n)
 ~~~
 
-<!--
+
 ## Answers to example quiz questions
 
 2)
