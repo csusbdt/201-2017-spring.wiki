@@ -66,6 +66,7 @@ Hint: Compare a[i] with a[i + 1] and remember to stop at i = n - 1 so you don't 
 
 Submit your work by sending the url of your Cloud9 workspace to the teaching assistant and CC the instructor.  The subject line of your email should be _CSE201 Assignment: Arrays_.
 
+<!--
 ## Example quiz questions
 
 1) The above problems may appear on a quiz.
@@ -128,7 +129,6 @@ bool isLucky(int a[], int len)
 int total(int a[100][100])
 ~~~
 
-<!--
 ## Answers to example quiz questions
 
 2) 
@@ -224,4 +224,4 @@ for (int r = 0; r < 100; ++r) {
 }
 return sum;
 ~~~
--->
+
