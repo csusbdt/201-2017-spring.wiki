@@ -111,6 +111,7 @@ To get your Cloud9 cse201 workspace link, do the following.
 
 After logging into Cloud9, open your cse201 workspace by clicking the Green _Open_ button.  Then copy the URL on top of the browser screen. It should look like the following: `https://ide.c9.io/[cloud9_id]/cse201`, where `[cloud9_id]` is represented as the username you chose when you made the account.
 
+<!--
 ## Example quiz questions
 
 1) What is the Unix command to display your current working directory?
@@ -140,7 +141,6 @@ your home directory.
 
 12) Suppose there is a folder named lab01 in your parent directory.  Show the Unix command to create a folder named test within the lab01 folder.  Make no assumptions about your current directory.
 
-<!--
 ## Answers to example quiz questions
 
 1) pwd
