@@ -5,7 +5,7 @@
     using namespace std;
 
     int main() {
-        bool true_value = false; //1
+        bool true_value = true; //1
         bool false_value = false; //0
         int less_than_100 = 99, 
             greater_than_100 = 101,
