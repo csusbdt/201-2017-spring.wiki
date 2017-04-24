@@ -143,6 +143,7 @@ k--;       // k becomes 4.
 Here are examples of the pre-increment and post-increment operators.
 
 ~~~
+int k = 7;
 cout << ++k;  // Prints 8 because increment is done before k is used.
 cout << k++;  // Prints 8 because increment is done after k is used.
 cout << k;    // Prints 9.
