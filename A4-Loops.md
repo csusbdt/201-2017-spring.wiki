@@ -53,7 +53,7 @@ Implement a function that takes an integer value and returns true if the integer
 bool isPrime(int n)
 ~~~
 
-Include the function in a console program that calls the isPrime function with a range of values that test several common cases as well as the boundary cases. Use an assert statement for each test case. 
+Include the function in a console program that calls the isPrime function with a range of values that test several common cases as well as the boundary cases. Use cout for each test case. 
 
 ## Exercise 6: Factoring numbers (10 points)
 
