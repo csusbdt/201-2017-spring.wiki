@@ -11,7 +11,7 @@ __Peer Lab Sessions:__
 | May 26 | 1:30 - 3:20 |  JB 360  | Vectors, Classes                      | 10 points     |
 | Jun 1  | 3:00 - 4:50 |  JB 360  | Vectors, Classes                      | 10 points     |
 
-Max 10 points extra credit given for the same topics.
+Max __10 points extra credit__ given for the same topics.
 
 ---
 
