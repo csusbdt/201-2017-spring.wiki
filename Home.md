@@ -1,9 +1,20 @@
 ## CSE 201 Intro to Computer Science I
 
+---
+
 |    Peer Lab Session       |                 Topics                |
 |---------------------------|---------------------------------------|
 | May 12 1:30 - 3:20 JB 360 | Functions, Arrays, Searching, Sorting |
 
+---
+
+__Peer Lab Sessions:__
+
+|  Date  |    Time     | Location |                 Topics                |
+|--------|-------------|----------|---------------------------------------|
+| May 12 | 1:30 - 3:20 |  JB 360  | Functions, Arrays, Searching, Sorting |
+
+---
 
 | Meeting |               Reading/Lecture               |            Activity            | Peer Lab Sessions |
 |:-------:|---------------------------------------------|--------------------------------|-------------------|
