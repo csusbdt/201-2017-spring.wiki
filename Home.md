@@ -1,5 +1,7 @@
 ## CSE 201 Intro to Computer Science I
 
+__Monday Lab Students:__ final exam will be held on Monday, June 12.
+
 ---
 
 __Peer Lab Sessions:__
